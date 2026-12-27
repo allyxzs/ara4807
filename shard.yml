@@ -1,0 +1,10 @@
+name: ara4807
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Creative Sewing Chronicler — creative sewing chronicler with timeline, milestones, notes and retrospective (ARA 4807, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4807:
+    main: src/main.cr
